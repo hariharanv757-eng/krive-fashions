@@ -1,0 +1,28 @@
+@import "tailwindcss";
+body{background:radial-gradient(circle at 60% 20%,#FBF8F3,#F2EBE0) fixed;color:#1F1814;font-family:'Plus Jakarta Sans','Noto Sans Tamil',system-ui,sans-serif}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond','Noto Sans Tamil',Georgia,serif;letter-spacing:-.01em}
+.card{background:#ffffffe6;backdrop-filter:blur(12px);border:1px solid #2b211a14;border-radius:24px;box-shadow:0 18px 50px -24px #2b211a55}
+.btn{border-radius:99px;padding:.6rem 1.1rem;font-weight:600;font-size:.85rem;white-space:nowrap;border:1px solid #2b211a22}
+.gold{background:#A88446;color:#fff}.gold:hover{background:#B99658}.dark{background:#1F1814;color:#fff}
+@keyframes fi{from{opacity:0}}@keyframes fo{to{opacity:0}}
+.fade-in{animation:fi .22s ease both}.fade-out{animation:fo .22s ease both}
+.jute{background:repeating-linear-gradient(0deg,#a8844618 0 2px,transparent 2px 5px),repeating-linear-gradient(90deg,#a8844622 0 2px,transparent 2px 6px),#EBDFC8}
+.jagged{--z:8px;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--z)) 51% repeat-x,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(2*var(--z)) 51% repeat-x}
+@keyframes slide{from{transform:translateX(100%)}}@keyframes bump{40%{transform:scale(1.5) translateY(-3px)}}
+.slide-in{animation:slide .25s ease}.bump{display:inline-block;animation:bump .4s ease}
+.backdrop{animation:fi .3s ease both;backdrop-filter:blur(6px)}
+.slide-in{animation:slide .45s cubic-bezier(.22,1,.36,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}.rise{animation:rise .4s cubic-bezier(.22,1,.36,1) both}
+.press{transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease}
+.press:active:not(:disabled){transform:scale(.93);box-shadow:0 0 0 7px #a8844438}
+@media (prefers-reduced-motion:reduce){.backdrop,.slide-in,.rise,.bump{animation:none}.press{transition:none}}
+.kora{background:repeating-linear-gradient(0deg,#8a6a3014 0 1px,#fff0 1px 3px,#ffffff66 3px 4px,#fff0 4px 7px),repeating-linear-gradient(90deg,#8a6a3017 0 1px,#fff0 1px 3px,#ffffff55 3px 4px,#fff0 4px 6px),#F1E8D4;box-shadow:-18px 0 40px -18px #1f181480,inset 8px 0 18px -12px #7a5a2555}
+.stitch{position:absolute;inset:8px;border:2px dashed #a0742c;border-radius:14px;pointer-events:none;box-shadow:0 0 0 1px #fff8}
+.rod{position:absolute;left:8px;right:8px;bottom:6px;height:13px;border-radius:9px;background:linear-gradient(#e0b274,#b87c3f 55%,#8a5528);box-shadow:0 4px 6px -2px #3a281866}
+.patch{position:absolute;bottom:0;width:36px;height:27px;border-radius:7px 7px 3px 3px;background:#E6D8B8;outline:1.5px dashed #a0742c;outline-offset:-4px;box-shadow:0 2px 4px #3a281830}
+.label{display:inline-block;background:#641423;color:#E2C98A;font-size:.68rem;font-weight:600;letter-spacing:.16em;padding:.5rem .9rem;border-radius:3px;outline:1px dashed #E2C98A99;outline-offset:-4px;box-shadow:0 3px 8px -3px #3a281899}
+.bag .card{background:#FFFDF6;border-radius:14px;box-shadow:0 1px 0 #fff inset,0 8px 16px -10px #5a3f1a88;backdrop-filter:none}
+.sheen{position:absolute;inset:-20% auto -20% -60%;width:35%;transform:skewX(-18deg);background:linear-gradient(90deg,#fff0,#ffffff45,#fff0);pointer-events:none;animation:sweep 1.4s .25s ease-in-out both}
+.group:hover .sheen{animation:sweep2 1.4s ease-in-out}
+@keyframes sweep{to{left:130%}}@keyframes sweep2{from{left:-60%}to{left:130%}}
+@media (prefers-reduced-motion:reduce){.sheen{display:none}}
